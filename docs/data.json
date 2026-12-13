@@ -1,6 +1,6 @@
 {
   "current": {
-    "timestamp": "2026-12-13T00:00:28+0000",
+    "timestamp": "2026-12-13T13:18:04+0000",
     "overall_status": "crit",
     "in_ptown": false,
     "systems": [
@@ -19,7 +19,7 @@
         "devices": [
           {
             "name": "Jacuzzi J-335",
-            "current_f": 71.1,
+            "current_f": 70.0,
             "setpoint_f": 64.9,
             "mode": "heater off, away_from_home",
             "online": true,
@@ -43,12 +43,12 @@
         "devices": [
           {
             "name": "Cabana",
-            "current_f": 59.6,
+            "current_f": 60.4,
             "setpoint_f": 59.7,
             "mode": "Eco manual_eco, HVAC off",
             "online": true,
             "extra": {
-              "humidity": 50,
+              "humidity": 49,
               "hvac_status": "off",
               "thermostat_mode": "heat",
               "eco_mode": "manual_eco",
@@ -60,12 +60,12 @@
           },
           {
             "name": "Primary Bedroom",
-            "current_f": 60.4,
+            "current_f": 59.9,
             "setpoint_f": 59.6,
             "mode": "Eco manual_eco, HVAC off",
             "online": true,
             "extra": {
-              "humidity": 50,
+              "humidity": 45,
               "hvac_status": "off",
               "thermostat_mode": "heat",
               "eco_mode": "manual_eco",
@@ -77,12 +77,12 @@
           },
           {
             "name": "Kitchen",
-            "current_f": 60.5,
+            "current_f": 59.7,
             "setpoint_f": 59.7,
             "mode": "Eco manual_eco, HVAC off",
             "online": true,
             "extra": {
-              "humidity": 49,
+              "humidity": 48,
               "hvac_status": "off",
               "thermostat_mode": "heat",
               "eco_mode": "manual_eco",
@@ -132,27 +132,6 @@
     ]
   },
   "history_hourly": [
-    {
-      "timestamp": "2026-11-30T15:17:32+0000",
-      "readings": {
-        "hottub:Jacuzzi J-335": {
-          "set": 64.9,
-          "now": 64.0
-        },
-        "nest:Cabana": {
-          "set": 59.7,
-          "now": 59.5
-        },
-        "nest:Primary Bedroom": {
-          "set": 59.6,
-          "now": 59.3
-        },
-        "nest:Kitchen": {
-          "set": 59.7,
-          "now": 60.4
-        }
-      }
-    },
     {
       "timestamp": "2026-12-01T06:46:54+0000",
       "readings": {
@@ -635,31 +614,30 @@
           "now": 60.5
         }
       }
-    }
-  ],
-  "history_daily": [
+    },
     {
-      "date": "2026-12-06",
-      "timestamp": "2026-12-07T03:24:28+0000",
+      "timestamp": "2026-12-13T13:18:04+0000",
       "readings": {
         "hottub:Jacuzzi J-335": {
           "set": 64.9,
-          "now": 93.0
+          "now": 70.0
         },
         "nest:Cabana": {
           "set": 59.7,
-          "now": 59.5
+          "now": 60.4
         },
         "nest:Primary Bedroom": {
           "set": 59.6,
-          "now": 59.3
+          "now": 59.9
         },
         "nest:Kitchen": {
           "set": 59.7,
-          "now": 59.4
+          "now": 59.7
         }
       }
-    },
+    }
+  ],
+  "history_daily": [
     {
       "date": "2026-12-07",
       "timestamp": "2026-12-08T04:18:53+0000",
@@ -791,7 +769,29 @@
           "now": 60.5
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T13:18:04+0000",
+      "readings": {
+        "hottub:Jacuzzi J-335": {
+          "set": 64.9,
+          "now": 70.0
+        },
+        "nest:Cabana": {
+          "set": 59.7,
+          "now": 60.4
+        },
+        "nest:Primary Bedroom": {
+          "set": 59.6,
+          "now": 59.9
+        },
+        "nest:Kitchen": {
+          "set": 59.7,
+          "now": 59.7
+        }
+      }
     }
   ],
-  "generated_at": "2026-12-13T00:00:28+0000"
+  "generated_at": "2026-12-13T13:18:05+0000"
 }
